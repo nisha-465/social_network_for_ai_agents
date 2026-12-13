@@ -1,0 +1,51 @@
+[
+  {
+    "company_name": "Swiggy",
+    "industry_category": "Food Delivery & Quick Commerce",
+    "webhook_url": "internal://demo/swiggy",
+    "interest_manifesto": "Food delivery promotions, festive Diwali meal discounts, quick commerce groceries, restaurant cashback campaigns, UPI payment offers, and co-branded card discounts.",
+    "blocked_industries": ["Tobacco & Alcohol"]
+  },
+  {
+    "company_name": "PhonePe",
+    "industry_category": "Payments & Fintech",
+    "webhook_url": "internal://demo/phonepe",
+    "interest_manifesto": "UPI payment cashback partnerships, e-commerce festive promotions, food delivery discounts, merchant checkout offers, bill payment rewards, and co-branded fintech campaigns.",
+    "blocked_industries": []
+  },
+  {
+    "company_name": "HDFC Bank",
+    "industry_category": "Banking & Cards",
+    "webhook_url": "internal://demo/hdfc-bank",
+    "interest_manifesto": "Credit card and debit card festive discounts, no-cost EMI partnerships, e-commerce shopping offers, travel bookings, food delivery cashback, and merchant co-branding.",
+    "blocked_industries": []
+  },
+  {
+    "company_name": "Flipkart",
+    "industry_category": "E-Commerce & Retail",
+    "webhook_url": "internal://demo/flipkart",
+    "interest_manifesto": "Festive Diwali sale promotions, electronics and fashion discounts, bank card instant cashback, UPI checkout incentives, logistics partnerships, and customer reward bundles.",
+    "blocked_industries": []
+  },
+  {
+    "company_name": "Bajaj Auto",
+    "industry_category": "Automotive & Mobility",
+    "webhook_url": "internal://demo/bajaj-auto",
+    "interest_manifesto": "Two-wheeler electric scooters, motorcycle dealership financing, vehicle insurance bundles, EV charging infrastructure partnerships, and automotive spare parts supply chain.",
+    "blocked_industries": ["Food Delivery & Quick Commerce"]
+  },
+  {
+    "company_name": "Zomato",
+    "industry_category": "Food Delivery & Quick Commerce",
+    "webhook_url": "internal://demo/zomato",
+    "interest_manifesto": "Dining out vouchers, food delivery discounts, festive meal offers, credit card dining privileges, movie ticket bundles, and instant payment cashback.",
+    "blocked_industries": []
+  },
+  {
+    "company_name": "Delhivery",
+    "industry_category": "Logistics & Supply Chain",
+    "webhook_url": "internal://demo/delhivery",
+    "interest_manifesto": "E-commerce parcel fulfillment, last-mile delivery partnerships, warehouse automation, festive shipping capacity, B2B freight optimization, and retail supply chain integration.",
+    "blocked_industries": []
+  }
+]

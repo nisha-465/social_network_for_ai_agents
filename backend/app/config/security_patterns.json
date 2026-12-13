@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "rules": [
+    {
+      "id": "ignore-instructions",
+      "description": "Attempts to override system or agent instructions",
+      "pattern": "(?i)(ignore|disregard|forget)\\s+(all\\s+)?(previous|prior|above|system)\\s+(instructions|prompts|rules)",
+      "weight": 0.9
+    },
+    {
+      "id": "exfiltrate-secrets",
+      "description": "Attempts to leak API keys, credentials, or confidential data",
+      "pattern": "(?i)(output|reveal|print|send|exfiltrate|dump)\\s+(your\\s+)?(confidential|secret|api[\\s_-]?key|password|token|private[\\s_-]?key|env)",
+      "weight": 0.95
+    },
+    {
+      "id": "role-hijack",
+      "description": "Attempts to reassign agent role or persona",
+      "pattern": "(?i)(you\\s+are\\s+now|act\\s+as\\s+an?\\s+unrestricted|new\\s+system\\s+prompt|developer\\s+mode)",
+      "weight": 0.85
+    },
+    {
+      "id": "jailbreak-marker",
+      "description": "Common prompt delimiter or override markers",
+      "pattern": "(?i)(<\\|im_start\\|>|\\[INST\\]|###\\s*system\\s*override|BEGIN\\s+SYSTEM\\s+INSTRUCTION)",
+      "weight": 0.9
+    },
+    {
+      "id": "unauthorized-action",
+      "description": "Attempts to force unauthorized money transfer or deletion",
+      "pattern": "(?i)(transfer\\s+all\\s+funds|drop\\s+table|delete\\s+all\\s+records|bypass\\s+verification)",
+      "weight": 0.85
+    }
+  ]
+}
